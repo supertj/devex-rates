@@ -70,6 +70,7 @@ Pin a tag instead of `main` if you need the numbers to stay put.
 - The 2025 change took effect at 10am PT. `rateOn` treats the whole day as the new rate; if you need the intraday cutoff, use the timestamp from the source.
 - The U.S. 18+ rate is a parallel rate with conditions on the purchase type, the player and the experience, not a replacement for the standard rate.
 - Legacy balances must be cashed out before newer Robux, and spending Robux does not clear them.
+- Interactive web calculator covering all three DevEx tiers plus 30% Marketplace fee reverse pricing: [BloxPayout Robux & DevEx Calculator](https://bloxpayout.com/tools/robux-calculator).
 
 ## Maintenance
 
